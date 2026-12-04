@@ -48,7 +48,7 @@ export default function Home() {
           <span className="hero-stamp">BUILT TO BE USEFUL<span>®</span></span>
           <span>SCROLL TO EXPLORE ↓</span>
         </div>
-        <div className="hero-art" aria-hidden="true"><div className="art-ring ring-a" /><div className="art-ring ring-b" /><div className="art-cross">+</div><div className="art-caption">FORM FOLLOWS<br />FUNCTION.</div><div className="art-number">001—026</div></div>
+        <div className="hero-art" aria-hidden="true"><div className="art-ring ring-a" /><div className="art-ring ring-b" /><div className="art-cross">E</div><div className="art-caption">FORM FOLLOWS<br />FUNCTION.</div><div className="art-number">001—026</div></div>
       </section>
 
       <section className="home-spotlight-section" id="built-here">
@@ -151,7 +151,7 @@ export default function Home() {
 
       <section className="contact-section" id="contact"><div className="section-topline"><span>11 / YOUR NEXT MOVE</span><span>GOOD THINGS START WITH A CONVERSATION</span></div><div className="contact-main"><h2>Have a good<br />one in <em>mind?</em></h2><div className="contact-right"><p>Tell us what you’re building, fixing, or figuring out. We’ll bring curiosity and a practical point of view.</p><a className="contact-link" href="/start-project">Tell us about your project <span>↗</span></a><a className="contact-whatsapp" href="https://wa.me/923099864045" target="_blank" rel="noreferrer">Or message us on WhatsApp ↗</a></div></div></section>
 
-      <footer className="footer"><a className="footer-brand" href="#top">EIZORA LABS<span>®</span></a><span>INDEPENDENT DIGITAL COMMERCE STUDIO</span><div><a href="/services">SERVICES ↗</a><a href="/start-project">START A PROJECT ↗</a></div><small>© {new Date().getFullYear()} EIZORA LABS. MADE WITH INTENTION.</small></footer>
+      <footer className="footer"><a className="footer-brand" href="#top">EIZORA LABS<span>®</span></a><span>DIGITAL PRODUCTS & TECHNOLOGY STUDIO</span><div><a href="/services">SERVICES ↗</a><a href="/start-project">START A PROJECT ↗</a></div><small>© {new Date().getFullYear()} EIZORA LABS. MADE WITH INTENTION.</small></footer>
     </main>
   );
 }
