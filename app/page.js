@@ -19,7 +19,7 @@ export default function Home() {
     <main id="top">
       <header className="masthead">
         <a className="wordmark" href="#top" aria-label="Eizora Labs home"><span className="mark">E</span><span>EIZORA<span className="wordmark-light"> LABS</span></span></a>
-        <nav aria-label="Main navigation"><a href="/services">Services</a><a href="/portfolio">Portfolio</a><a href="#studio">Studio</a></nav>
+        <nav aria-label="Main navigation"><a href="/ecosystem#products">Products</a><a href="/ecosystem#studios">Studios</a><a href="/ecosystem#shopify-assets">Shopify Assets</a><a href="/services">Services</a><a href="/portfolio">Work</a></nav>
         <a className="masthead-cta" href="/start-project">Start a project <span>↗</span></a>
       </header>
 
@@ -27,7 +27,7 @@ export default function Home() {
         <div className="hero-kicker"><span className="kicker-line" /> INDEPENDENT DIGITAL COMMERCE STUDIO <span className="hero-location">KARACHI · WORKING EVERYWHERE</span></div>
         <div className="hero-title-wrap">
           <h1>Make digital<br /><em>mean</em> business<span className="hero-period">.</span></h1>
-          <div className="hero-aside"><span className="aside-index">[ E / 001 ]</span><p>We turn good ideas into useful digital experiences — built with clarity, craft, and a healthy respect for the details.</p><a href="#services">Explore our capabilities <span>↓</span></a></div>
+          <div className="hero-aside"><span className="aside-index">[ E / 001 ]</span><p>We turn good ideas into useful digital experiences — built with clarity, craft, and a healthy respect for the details.</p><a href="#services">Explore the Eizora ecosystem <span>↓</span></a></div>
         </div>
         <div className="hero-bottom">
           <span>STRATEGY / DESIGN / DEVELOPMENT</span>
@@ -78,7 +78,7 @@ export default function Home() {
         <div className="studio-copy"><div className="section-index">05 / THE STUDIO</div><h2>Small studio.<br /><em>Wide lens.</em></h2><p>Eizora Labs is an independent digital studio founded by Murtaza Siddiqui. We bring design thinking and hands-on development together to help growing businesses build a stronger presence online.</p><p>We believe in useful ideas, honest collaboration, and making every detail earn its place.</p><div className="founder-line"><span>MURTAZA SIDDIQUI</span><span>FOUNDER / BUILDER</span></div></div>
       </section>
 
-      <section className="contact-section" id="contact"><div className="section-topline"><span>06 / YOUR NEXT MOVE</span><span>GOOD THINGS START WITH A CONVERSATION</span></div><div className="contact-main"><h2>Have a good<br />one in <em>mind?</em></h2><div className="contact-right"><p>Tell us what you’re building, fixing, or figuring out. We’ll bring curiosity and a practical point of view.</p><a className="contact-link" href="/start-project">Tell us about your project <span>↗</span></a><a className="contact-whatsapp" href="https://wa.me/923099864045" target="_blank" rel="noreferrer">Or message us on WhatsApp ↗</a></div></div></section>
+      <section className="ecosystem-home-promo"><div className="section-topline"><span>06 / THE EIZORA ECOSYSTEM</span><a href="/ecosystem">EXPLORE PRODUCTS & STUDIOS ↗</a></div><div className="ecosystem-home-promo-inner"><h2>Built to be<br /><em>useful.</em></h2><p>Explore our digital products, specialized studios, and growing library of Shopify storefront assets — all under one roof.</p><a href="/ecosystem">Explore the ecosystem <span>↗</span></a></div></section>\n\n      <section className="contact-section" id="contact"><div className="section-topline"><span>06 / YOUR NEXT MOVE</span><span>GOOD THINGS START WITH A CONVERSATION</span></div><div className="contact-main"><h2>Have a good<br />one in <em>mind?</em></h2><div className="contact-right"><p>Tell us what you’re building, fixing, or figuring out. We’ll bring curiosity and a practical point of view.</p><a className="contact-link" href="/start-project">Tell us about your project <span>↗</span></a><a className="contact-whatsapp" href="https://wa.me/923099864045" target="_blank" rel="noreferrer">Or message us on WhatsApp ↗</a></div></div></section>
 
       <footer className="footer"><a className="footer-brand" href="#top">EIZORA LABS<span>®</span></a><span>INDEPENDENT DIGITAL COMMERCE STUDIO</span><div><a href="/services">SERVICES ↗</a><a href="/start-project">START A PROJECT ↗</a></div><small>© {new Date().getFullYear()} EIZORA LABS. MADE WITH INTENTION.</small></footer>
     </main>
