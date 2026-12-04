@@ -483,3 +483,57 @@ body{background:var(--paper);color:var(--ink)}
   .portfolio-live-card .work-card-info{display:block}
   .portfolio-card-actions{align-items:flex-start;margin-top:17px;gap:12px}
 }
+\n
+/* Eizora ecosystem catalogue */
+.ecosystem-page{min-height:100vh;background:#0b0e13;color:#f1f3f7}
+.ecosystem-nav{height:78px;padding:0 5.2vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #2a303b}
+.ecosystem-nav nav{display:flex;gap:30px;font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#9aa3b2}
+.ecosystem-nav nav a:hover,.ecosystem-page a:hover{color:#a9bbff}
+.ecosystem-hero{min-height:620px;position:relative;overflow:hidden;padding:55px 10.4vw 48px;background:radial-gradient(circle at 78% 48%,#18243a 0,transparent 32%),#0b0e13}
+.ecosystem-label{font:9px var(--mono);letter-spacing:.13em;color:#9aaddc}
+.ecosystem-eyebrow{margin:100px 0 22px;font:9px var(--mono);letter-spacing:.15em;color:#aebbd1}
+.ecosystem-hero h1{position:relative;z-index:1;margin:0;font-size:clamp(82px,13vw,170px);line-height:.78;letter-spacing:-.1em;font-weight:500}
+.ecosystem-hero h1 em,.ecosystem-section h2 em,.ecosystem-cta h2 em{font-family:var(--serif);font-weight:500;color:#91a8ff}
+.ecosystem-hero-bottom{display:flex;align-items:end;justify-content:space-between;gap:35px;margin-top:55px;max-width:790px}
+.ecosystem-hero-bottom p{max-width:420px;color:#aeb8c8;font-size:14px;line-height:1.85}
+.ecosystem-hero-bottom a,.ecosystem-assets-intro>a,.ecosystem-cta>a{font:9px var(--mono);letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid #8797b7;padding-bottom:12px;white-space:nowrap}
+.ecosystem-orbit{position:absolute;right:11%;top:155px;width:300px;aspect-ratio:1;border:1px solid #34435d;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 0 45px #0b0e13,0 0 0 46px #27354a,0 0 0 90px #0b0e13,0 0 0 91px #202c40}
+.ecosystem-orbit span{font:italic 190px var(--serif);color:#7896ff}
+.ecosystem-section{padding:100px 10.4vw}
+.ecosystem-section-head{display:grid;grid-template-columns:1fr 1fr;gap:50px;border-bottom:1px solid #2a303b;padding-bottom:18px}
+.ecosystem-section-head>p{max-width:430px;margin:0;color:#a4adbc;font-size:12px;line-height:1.8}
+.ecosystem-section h2{font-size:clamp(58px,8vw,100px);line-height:.87;letter-spacing:-.09em;font-weight:500;margin:55px 0}
+.ecosystem-product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.ecosystem-product{padding:15px 15px 24px;border:1px solid #303949;background:#101722}
+.ecosystem-product-art{height:230px;background:radial-gradient(circle at 70% 35%,#26395d,#111a29 62%);display:flex;flex-direction:column;justify-content:space-between;padding:18px;overflow:hidden}
+.ecosystem-product-art>span,.ecosystem-product-art small{font:8px var(--mono);letter-spacing:.14em;color:#aebbd1}
+.ecosystem-product-art strong{font-size:clamp(40px,6vw,75px);font-weight:500;letter-spacing:-.09em}
+.ecosystem-product-art strong i{color:#7896ff;font-style:normal}
+.ecosystem-card-top{display:flex;justify-content:space-between;gap:12px;margin-top:20px;font:8px var(--mono);letter-spacing:.08em;color:#8795ad;text-transform:uppercase}
+.ecosystem-status{color:#9aaddc}
+.ecosystem-product h3,.ecosystem-card h3{font-size:25px;font-weight:500;letter-spacing:-.05em;margin:13px 0 8px}
+.ecosystem-product>p,.ecosystem-card p{min-height:48px;color:#a4adbc;font-size:12px;line-height:1.75}
+.ecosystem-product>a,.ecosystem-card>a{display:inline-block;margin-top:14px;padding-bottom:9px;border-bottom:1px solid #62769d;font:9px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.ecosystem-studios{background:#111824}
+.ecosystem-studio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.ecosystem-card{min-height:255px;padding:20px;border:1px solid #303949;background:#0d131d;display:flex;flex-direction:column;justify-content:space-between}
+.ecosystem-card-top{margin:0}
+.ecosystem-card h3{font-size:23px}
+.ecosystem-card p{min-height:0;margin-bottom:0}
+.ecosystem-tag{font:8px var(--mono);letter-spacing:.1em;color:#91a8ff;text-transform:uppercase}
+.ecosystem-assets{background:#0b0e13}
+.ecosystem-assets-intro{display:flex;align-items:end;justify-content:space-between;gap:25px;padding:0 0 28px;border-bottom:1px solid #303949}
+.ecosystem-assets-intro strong{font-size:22px;font-weight:500}
+.ecosystem-assets-intro p{margin:8px 0 0;color:#a4adbc;font-size:12px}
+.ecosystem-asset-row{display:grid;grid-template-columns:55px .8fr 1.2fr 20px;align-items:center;gap:18px;padding:23px 0;border-bottom:1px solid #252e3b}
+.ecosystem-asset-row>span:first-child{font:10px var(--mono);color:#91a8ff}
+.ecosystem-asset-row h3{font-size:17px;font-weight:500;margin:0}
+.ecosystem-asset-row p{font-size:11px;line-height:1.6;color:#a4adbc;margin:0}
+.ecosystem-asset-arrow{color:#91a8ff}
+.ecosystem-disclaimer{margin-top:22px;color:#78869b;font-size:10px;line-height:1.7}
+.ecosystem-cta{padding:95px 10.4vw;background:#151c28}
+.ecosystem-cta h2{font-size:clamp(58px,8vw,100px);line-height:.87;letter-spacing:-.09em;font-weight:500;margin:50px 0 22px}
+.ecosystem-cta>p{max-width:430px;color:#aeb8c8;font-size:13px;line-height:1.8;margin-bottom:30px}
+.ecosystem-footer{background:#07090d}
+@media(max-width:850px){.ecosystem-orbit{right:4%;transform:scale(.8);opacity:.6}.ecosystem-studio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ecosystem-section{padding-inline:7vw}}
+@media(max-width:620px){.ecosystem-nav{height:68px;padding:0 20px}.ecosystem-nav nav{display:none}.ecosystem-hero{min-height:600px;padding:35px 22px}.ecosystem-eyebrow{margin-top:100px;font-size:7px}.ecosystem-hero h1{font-size:clamp(76px,18vw,112px)}.ecosystem-orbit{width:190px;right:-15px;top:150px;opacity:.35}.ecosystem-orbit span{font-size:120px}.ecosystem-hero-bottom{display:block;margin-top:48px}.ecosystem-hero-bottom p{max-width:320px}.ecosystem-hero-bottom a{display:inline-block;margin-top:20px}.ecosystem-section{padding:68px 22px}.ecosystem-section-head{grid-template-columns:1fr;gap:16px}.ecosystem-section h2{font-size:64px;margin:42px 0}.ecosystem-product-grid,.ecosystem-studio-grid{grid-template-columns:1fr}.ecosystem-product-art{height:200px}.ecosystem-product>p{min-height:0}.ecosystem-assets-intro{display:block}.ecosystem-assets-intro>a{display:inline-block;margin-top:22px}.ecosystem-asset-row{grid-template-columns:30px 1fr 18px;gap:10px}.ecosystem-asset-row h3{font-size:15px}.ecosystem-asset-row p{grid-column:2;grid-row:2}.ecosystem-asset-arrow{grid-column:3;grid-row:1}.ecosystem-cta{padding:70px 22px}.ecosystem-cta h2{font-size:65px}}
