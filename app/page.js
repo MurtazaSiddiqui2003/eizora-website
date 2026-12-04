@@ -27,7 +27,7 @@ export default function Home() {
         <div className="hero-kicker"><span className="kicker-line" /> INDEPENDENT DIGITAL COMMERCE STUDIO <span className="hero-location">KARACHI · WORKING EVERYWHERE</span></div>
         <div className="hero-title-wrap">
           <h1>Make digital<br /><em>mean</em> business<span className="hero-period">.</span></h1>
-          <div className="hero-aside"><span className="aside-index">[ E / 001 ]</span><p>We turn good ideas into useful digital experiences — built with clarity, craft, and a healthy respect for the details.</p><a href="#services">Explore the Eizora ecosystem <span>↓</span></a></div>
+          <div className="hero-aside"><span className="aside-index">[ E / 001 ]</span><p>We turn good ideas into useful digital experiences — built with clarity, craft, and a healthy respect for the details.</p><a href="/ecosystem">Explore the Eizora ecosystem <span>↗</span></a></div>
         </div>
         <div className="hero-bottom">
           <span>STRATEGY / DESIGN / DEVELOPMENT</span>
