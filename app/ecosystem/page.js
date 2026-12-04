@@ -71,8 +71,23 @@ export default function EcosystemPage() {
         <div className="ecosystem-section-head"><SectionLabel>03 / SHOPIFY ASSETS</SectionLabel><p>A growing collection of reusable Liquid sections and page templates, built to make storefront work faster and more consistent.</p></div>
         <h2>Build better<br /><em>storefronts.</em></h2>
         <div className="ecosystem-assets-intro"><div><strong>Shopify Studio</strong><p>Reusable sections, product experiences, and complete storefront layouts.</p></div><a href="https://github.com/MurtazaSiddiqui2003/Shopify-Liquid" target="_blank" rel="noreferrer">Browse the GitHub library <Arrow /></a></div>
-        <div className="ecosystem-asset-list">{assetGroups.map(item => <article className="ecosystem-asset-row" key={item.number}><span>{item.number}</span><h3>{item.title}</h3><p>{item.items}</p><span className="ecosystem-asset-arrow">↗</span></article>)}</div>
-        <p className="ecosystem-disclaimer">The Shopify library is actively evolving. Individual assets and templates should be checked for theme compatibility and storefront QA before production use.</p>
+        <div className="ecosystem-catalogue">
+          {assetGroups.map(group => <section className="ecosystem-asset-group" key={group.number}>
+            <div className="ecosystem-asset-group-head"><span>{group.number} / ASSET CATEGORY</span><div><h3>{group.title}</h3><p>{group.description}</p></div></div>
+            <div className="ecosystem-asset-cards">{group.items.map(([name, path, description]) => <article className="ecosystem-asset-card" key={path}>
+              <div className="ecosystem-asset-card-top"><span>LIQUID SECTION</span><span>DRAFT · QA PENDING</span></div>
+              <h4>{name}</h4><p>{description}</p>
+              <a href={githubFile(path)} target="_blank" rel="noreferrer">View source <Arrow /></a>
+            </article>)}</div>
+          </section>)}
+        </div>
+        <div className="ecosystem-template-catalogue">
+          <div className="ecosystem-template-heading"><span>06 / STOREFRONT TEMPLATES</span><h3>Layouts to build on.</h3><p>JSON templates that compose the Eizora sections into useful starting points.</p></div>
+          <div className="ecosystem-template-grid">{storefrontTemplates.map(([name, path, description]) => <article className="ecosystem-template-card" key={path}>
+            <span>JSON TEMPLATE · QA PENDING</span><h4>{name}</h4><p>{description}</p><a href={githubFile(path)} target="_blank" rel="noreferrer">View template <Arrow /></a>
+          </article>)}</div>
+        </div>
+        <p className="ecosystem-disclaimer">These assets are draft implementations. Schema and JSON checks do not guarantee compatibility with every Shopify theme. Install in an unpublished theme and complete Theme Editor, storefront, mobile, accessibility, and cart-flow QA before production use. The library README includes installation notes and dependencies.</p>
       </section>
 
       <section className="ecosystem-cta"><SectionLabel>04 / BUILT TO BE USEFUL</SectionLabel><h2>Have something<br />worth <em>building?</em></h2><p>From a focused tool to a complete digital experience, let&apos;s make the right thing with intent.</p><a href="/start-project">Start a conversation <Arrow /></a></section>
