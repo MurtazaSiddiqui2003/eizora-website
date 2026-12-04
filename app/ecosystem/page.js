@@ -11,7 +11,7 @@ const studios = [
   { name: "CRO Studio", tag: "Conversion optimization", status: "Deployed · evolving", description: "Inspect storefront experiences, surface usability opportunities, and organize practical improvements.", href: "https://eizora-cro-studio.vercel.app" },
   { name: "Social Studio", tag: "Social media workflow", status: "Deployed · evolving", description: "A workspace for planning, creating, and organizing social content across brand channels.", href: "https://eizora-social-studio.vercel.app" },
   { name: "AI Studio", tag: "AI research & workflows", status: "Deployed · evolving", description: "An evolving home for AI-powered research, model exploration, and useful workflows.", href: "https://github.com/MurtazaSiddiqui2003/eizora-ai-studio" },
-  { name: "Shopify Studio", tag: "Storefront assets", status: "Active build", description: "A growing library of reusable Shopify Liquid sections, product experiences, and storefront templates.", href: "https://github.com/MurtazaSiddiqui2003/Shopify-Liquid" },
+  { name: "Shopify Studio", tag: "Storefront assets", status: "Active build", description: "A growing library of reusable storefront sections, product experiences, and page templates.", href: "/shopify-studio" },
 ];
 
 const assetGroups = [
@@ -57,7 +57,7 @@ const storefrontTemplates = [
   ["Campaign Landing Page", "templates/page.eizora-landing.json", "A landing-page composition for launches and campaigns."]
 ];
 
-const githubFile = (path) => `https://github.com/MurtazaSiddiqui2003/Shopify-Liquid/blob/main/${path}`;
+const assetAnchor = (path) => `/shopify-studio#asset-${path.split("/").pop().replace(".liquid", "")}`;
 
 function Arrow() { return <span aria-hidden="true">↗</span>; }
 
@@ -70,7 +70,7 @@ function StudioCard({ item, index }) {
     <article className="ecosystem-card">
       <div className="ecosystem-card-top"><span>0{index + 1} / STUDIO</span><span className="ecosystem-status">{item.status}</span></div>
       <div><span className="ecosystem-tag">{item.tag}</span><h3>{item.name}</h3><p>{item.description}</p></div>
-      <a href={item.href} target="_blank" rel="noreferrer">Explore studio <Arrow /></a>
+      {item.href.startsWith("/") ? <a href={item.href}>Explore studio <Arrow /></a> : <a href={item.href} target="_blank" rel="noreferrer">Explore studio <Arrow /></a>}
     </article>
   );
 }
@@ -80,7 +80,7 @@ export default function EcosystemPage() {
     <main className="ecosystem-page">
       <header className="ecosystem-nav">
         <Link className="wordmark" href="/"><span className="mark">E</span><span>EIZORA<span className="wordmark-light"> LABS</span></span></Link>
-        <nav aria-label="Ecosystem navigation"><a href="#products">Products</a><a href="#studios">Studios</a><a href="#shopify-assets">Shopify assets</a></nav>
+        <nav aria-label="Ecosystem navigation"><a href="#products">Products</a><a href="#studios">Studios</a><a href="/shopify-studio">Shopify Studio</a></nav>
         <a className="masthead-cta" href="/start-project">Work with us <Arrow /></a>
       </header>
 
@@ -107,21 +107,21 @@ export default function EcosystemPage() {
       <section className="ecosystem-section ecosystem-assets" id="shopify-assets">
         <div className="ecosystem-section-head"><SectionLabel>03 / SHOPIFY ASSETS</SectionLabel><p>A growing collection of reusable Liquid sections and page templates, built to make storefront work faster and more consistent.</p></div>
         <h2>Build better<br /><em>storefronts.</em></h2>
-        <div className="ecosystem-assets-intro"><div><strong>Shopify Studio</strong><p>Reusable sections, product experiences, and complete storefront layouts.</p></div><a href="https://github.com/MurtazaSiddiqui2003/Shopify-Liquid" target="_blank" rel="noreferrer">Browse the GitHub library <Arrow /></a></div>
+        <div className="ecosystem-assets-intro"><div><strong>Shopify Studio</strong><p>Reusable sections, product experiences, and complete storefront layouts.</p></div><a href="/shopify-studio">Explore the component library <Arrow /></a></div>
         <div className="ecosystem-catalogue">
           {assetGroups.map(group => <section className="ecosystem-asset-group" key={group.number}>
             <div className="ecosystem-asset-group-head"><span>{group.number} / ASSET CATEGORY</span><div><h3>{group.title}</h3><p>{group.description}</p></div></div>
             <div className="ecosystem-asset-cards">{group.items.map(([name, path, description]) => <article className="ecosystem-asset-card" key={path}>
               <div className="ecosystem-asset-card-top"><span>LIQUID SECTION</span><span>DRAFT · QA PENDING</span></div>
               <h4>{name}</h4><p>{description}</p>
-              <a href={githubFile(path)} target="_blank" rel="noreferrer">View source <Arrow /></a>
+              <a href={assetAnchor(path)}>View component <Arrow /></a>
             </article>)}</div>
           </section>)}
         </div>
         <div className="ecosystem-template-catalogue">
           <div className="ecosystem-template-heading"><span>06 / STOREFRONT TEMPLATES</span><h3>Layouts to build on.</h3><p>JSON templates that compose the Eizora sections into useful starting points.</p></div>
           <div className="ecosystem-template-grid">{storefrontTemplates.map(([name, path, description]) => <article className="ecosystem-template-card" key={path}>
-            <span>JSON TEMPLATE · QA PENDING</span><h4>{name}</h4><p>{description}</p><a href={githubFile(path)} target="_blank" rel="noreferrer">View template <Arrow /></a>
+            <span>JSON TEMPLATE · QA PENDING</span><h4>{name}</h4><p>{description}</p><a href="/shopify-studio#templates">Explore template <Arrow /></a>
           </article>)}</div>
         </div>
         <p className="ecosystem-disclaimer">These assets are draft implementations. Schema and JSON checks do not guarantee compatibility with every Shopify theme. Install in an unpublished theme and complete Theme Editor, storefront, mobile, accessibility, and cart-flow QA before production use. The library README includes installation notes and dependencies.</p>
