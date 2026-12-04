@@ -15,12 +15,49 @@ const studios = [
 ];
 
 const assetGroups = [
-  { number: "01", title: "Storefront foundations", items: "Hero sections · announcement bars · navigation and trust elements" },
-  { number: "02", title: "Conversion components", items: "Testimonials · before & after · FAQs · product storytelling" },
-  { number: "03", title: "Product discovery", items: "Product comparisons · recommendations · collection banners · featured products" },
-  { number: "04", title: "Storefront templates", items: "Homepage · product page · collection page · campaign landing page" },
-  { number: "05", title: "Product & cart experiences", items: "Sticky add to cart · product tabs · size guide · quick view · cart drawer" },
+  { number: "01", title: "Storefront foundations", description: "Core sections for the first impression and structure of a storefront.", items: [
+    ["Premium Hero", "sections/eizora-premium-hero.liquid", "A configurable hero section for key campaigns and storefront messaging."],
+    ["Announcement Bar", "sections/eizora-announcement-bar.liquid", "A compact space for shipping updates, promotions, and store notices."],
+    ["Product Benefits", "sections/eizora-product-benefits.liquid", "Present key product benefits in a clear, scannable layout."],
+    ["Featured Collection", "sections/eizora-featured-collection.liquid", "Highlight a selected product collection on the homepage."],
+    ["Product Gallery", "sections/eizora-product-gallery.liquid", "A dedicated product image presentation section."]
+  ]},
+  { number: "02", title: "Product storytelling & trust", description: "Help shoppers understand products, benefits, and the people behind the brand.", items: [
+    ["Trust Badges", "sections/eizora-trust-badges.liquid", "Show reassurance points such as shipping, returns, and secure checkout."],
+    ["Testimonials", "sections/eizora-testimonials.liquid", "Display customer feedback in a structured testimonial layout."],
+    ["Before & After Slider", "sections/eizora-before-after.liquid", "An interactive visual comparison for suitable products and services."],
+    ["Image with Text", "sections/eizora-image-with-text.liquid", "Pair editorial imagery with supporting brand or product copy."],
+    ["FAQ Accordion", "sections/eizora-faq-accordion.liquid", "Organize common customer questions into expandable answers."]
+  ]},
+  { number: "03", title: "Product discovery & merchandising", description: "Make it easier to compare, discover, and explore products and collections.", items: [
+    ["Product Comparison", "sections/eizora-product-comparison.liquid", "Compare selected product features in one view."],
+    ["Product Recommendations", "sections/eizora-product-recommendations.liquid", "Surface related products to support further discovery."],
+    ["Collection Banner", "sections/eizora-collection-banner.liquid", "Give collection pages a configurable visual introduction."],
+    ["Featured Product", "sections/eizora-featured-product.liquid", "Give one selected product a dedicated promotional feature."],
+    ["Blog Posts", "sections/eizora-blog-posts.liquid", "Show selected editorial content on storefront pages."]
+  ]},
+  { number: "04", title: "Product page experiences", description: "Useful interactions that support product evaluation and purchase decisions.", items: [
+    ["Main Collection & Quick View", "sections/eizora-main-collection.liquid", "A collection grid with sorting, pagination, and optional product quick view."],
+    ["Sticky Add to Cart", "sections/eizora-sticky-add-to-cart.liquid", "Keep an add-to-cart action accessible as shoppers scroll."],
+    ["Product Details Tabs", "sections/eizora-product-tabs.liquid", "Organize specifications, details, and supporting product information."],
+    ["Size Guide Modal", "sections/eizora-size-guide-modal.liquid", "Provide sizing information in an accessible modal experience."],
+    ["Quantity Breaks", "sections/eizora-quantity-breaks.liquid", "Present quantity-based purchase options and incentives."]
+  ]},
+  { number: "05", title: "Cart experiences", description: "Cart-focused components to improve clarity and guide shoppers toward checkout.", items: [
+    ["Cart Drawer", "sections/eizora-cart-drawer.liquid", "An AJAX cart drawer with quantity updates, removal, subtotal, and checkout."],
+    ["Cart Progress Bar", "sections/eizora-cart-progress.liquid", "Show configurable cart subtotal milestones. Rewards must also be configured in Shopify."],
+    ["Cart Recommendations", "sections/eizora-cart-recommendations.liquid", "Suggest selected or collection-based products around the cart experience."]
+  ]}
 ];
+
+const storefrontTemplates = [
+  ["Starter Homepage", "templates/index.json", "A homepage composition using Eizora sections."],
+  ["Product Page", "templates/product.eizora.json", "An alternate product-page layout with product-focused sections."],
+  ["Collection Page", "templates/collection.eizora.json", "An alternate collection layout with grid and discovery features."],
+  ["Campaign Landing Page", "templates/page.eizora-landing.json", "A landing-page composition for launches and campaigns."]
+];
+
+const githubFile = (path) => `https://github.com/MurtazaSiddiqui2003/Shopify-Liquid/blob/main/${path}`;
 
 function Arrow() { return <span aria-hidden="true">↗</span>; }
 
