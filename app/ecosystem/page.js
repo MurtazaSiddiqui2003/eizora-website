@@ -1,5 +1,5 @@
 const products = [
-  { name: "Murimagine", type: "Creative tool", status: "Personal tool / evolving", description: "An image-generation workspace focused on turning product and creative references into polished visual concepts.", href: "https://github.com/MurtazaSiddiqui2003/murimagine" },
+  { name: "Murimagine", type: "Creative tool", status: "Personal tool / evolving", description: "An image-generation workspace focused on turning product and creative references into polished visual concepts.", href: null },
   { name: "Size Guide Studio", type: "E-commerce utility", status: "In development", description: "A practical size-chart creation workflow for stores that need clear, consistent product sizing.", href: "https://github.com/MurtazaSiddiqui2003/size-chart-studio" },
 ];
 
@@ -56,7 +56,7 @@ export default function EcosystemPage() {
       <section className="ecosystem-section" id="products">
         <div className="ecosystem-section-head"><SectionLabel>01 / DIGITAL PRODUCTS</SectionLabel><p>Focused tools designed to solve real, specific problems. Some are evolving; each is presented with its current status.</p></div>
         <h2>Useful by<br /><em>design.</em></h2>
-        <div className="ecosystem-product-grid">{products.map((item, i) => <article className="ecosystem-product" key={item.name}><div className="ecosystem-product-art"><span>EZ / 0{i + 1}</span><strong>{item.name.split(" ")[0]}<i>.</i></strong><small>{item.type.toUpperCase()}</small></div><div className="ecosystem-card-top"><span>{item.type}</span><span className="ecosystem-status">{item.status}</span></div><h3>{item.name}</h3><p>{item.description}</p><a href={item.href} target="_blank" rel="noreferrer">Explore product <Arrow /></a></article>)}</div>
+        <div className="ecosystem-product-grid">{products.map((item, i) => <article className="ecosystem-product" key={item.name}><div className="ecosystem-product-art"><span>EZ / 0{i + 1}</span><strong>{item.name.split(" ")[0]}<i>.</i></strong><small>{item.type.toUpperCase()}</small></div><div className="ecosystem-card-top"><span>{item.type}</span><span className="ecosystem-status">{item.status}</span></div><h3>{item.name}</h3><p>{item.description}</p>{item.href ? <a href={item.href} target="_blank" rel="noreferrer">Explore product <Arrow /></a> : <span className="ecosystem-coming-soon">Product overview coming soon</span> }</article>)}</div>
       </section>
 
       <section className="ecosystem-section ecosystem-studios" id="studios">
