@@ -78,7 +78,7 @@ export default function ShopifyStudioPage() {
             <div className="shopify-visual-note">LAYOUT STUDY / 001</div>
           </div>
         </div>
-        <div className="shopify-hero-meta"><span>05 COMPONENT CATEGORIES</span><span>25 LIQUID SECTIONS</span><span>04 STARTER TEMPLATES</span><span>BUILT TO BE USEFUL</span></div>
+        <div className="shopify-hero-meta"><span>05 COMPONENT CATEGORIES</span><span>23 LIQUID SECTIONS</span><span>04 STARTER TEMPLATES</span><span>BUILT TO BE USEFUL</span></div>
       </section>
 
       <section className="shopify-library-section" id="library">
