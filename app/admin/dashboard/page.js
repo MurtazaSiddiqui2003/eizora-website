@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 
 const labels = { new: "New", contacted: "Contacted", proposal_sent: "Proposal sent", won: "Won", lost: "Lost" };
 const dateValue = value => value ? new Date(value).toISOString().slice(0, 10) : "";
@@ -52,7 +53,7 @@ export default function AdminDashboard() {
 
   const counts = Object.keys(labels).map(key => ({ key, count: leads.filter(lead => lead.status === key).length }));
   return <main className="admin-shell admin-dashboard">
-    <div className="admin-top"><a href="/" className="admin-brand"><span>E</span> EIZORA LABS</a><div><span>PRIVATE LEAD DESK</span><button onClick={logout}>SIGN OUT ↗</button></div></div>
+    <div className="admin-top"><Link href="/" className="admin-brand"><span>E</span> EIZORA LABS</Link><div><span>PRIVATE LEAD DESK</span><button onClick={logout}>SIGN OUT ↗</button></div></div>
     <section className="admin-content">
       <div className="admin-dashboard-heading"><div><span className="admin-kicker">STUDIO OPERATIONS / 01</span><h1>Lead <em>desk.</em></h1><p>Every conversation, in one place.</p></div><button onClick={() => load().catch(err => setError(err.message))}>↻ REFRESH</button></div>
       <div className="lead-stats">{counts.map(item => <div key={item.key}><span>{labels[item.key]}</span><strong>{item.count}</strong></div>)}</div>
