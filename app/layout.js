@@ -2,10 +2,10 @@ import "./globals.css";
 
 export const metadata = {
   title: "Eizora Labs — Make digital mean business",
-  description: "An independent digital commerce studio building thoughtful websites, Shopify storefronts, and useful e-commerce experiences.",
+  description: "An independent digital products and technology studio building useful tools, specialized studios, Shopify storefront experiences, and thoughtful digital work.",
   openGraph: {
     title: "Eizora Labs — Make digital mean business",
-    description: "Independent digital commerce studio. Strategy, design, and development.",
+    description: "Digital products and technology. We build, improve, and grow useful digital experiences.",
     type: "website",
   },
 };
