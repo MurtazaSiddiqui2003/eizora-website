@@ -101,7 +101,7 @@ export default function Home() {
 
       <section className="home-shopify-section" id="shopify-assets">
         <div className="section-topline"><span>06 / SHOPIFY ASSETS</span><a href="/ecosystem#shopify-assets">EXPLORE THE CATALOGUE ↗</a></div>
-        <div className="home-shopify-inner"><div><span className="home-studio-type">EIZORA SHOPIFY STUDIO</span><h2>Better storefronts.<br /><em>One section at a time.</em></h2><p>Reusable Shopify Liquid sections, product-page experiences, cart components, and complete storefront templates—built as a growing asset library.</p><a href="/shopify-studio">EXPLORE THE COMPONENT LIBRARY ↗</a></div><div className="home-shopify-counts"><div><strong>05</strong><span>ASSET CATEGORIES</span></div><div><strong>25</strong><span>LIQUID SECTIONS</span></div><div><strong>04</strong><span>PAGE TEMPLATES</span></div></div></div>
+        <div className="home-shopify-inner"><div><span className="home-studio-type">EIZORA SHOPIFY STUDIO</span><h2>Better storefronts.<br /><em>One section at a time.</em></h2><p>Reusable Shopify Liquid sections, product-page experiences, cart components, and complete storefront templates—built as a growing asset library.</p><a href="/shopify-studio">EXPLORE THE COMPONENT LIBRARY ↗</a></div><div className="home-shopify-counts"><div><strong>05</strong><span>ASSET CATEGORIES</span></div><div><strong>23</strong><span>LIQUID SECTIONS</span></div><div><strong>04</strong><span>PAGE TEMPLATES</span></div></div></div>
       </section>
 
       <section className="intro-band">
