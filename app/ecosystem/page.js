@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const products = [
   { name: "Murimagine", type: "Creative tool", status: "Personal tool / evolving", description: "An image-generation workspace focused on turning product and creative references into polished visual concepts.", href: null },
   { name: "Size Guide Studio", type: "E-commerce utility", status: "In development", description: "A practical size-chart creation workflow for stores that need clear, consistent product sizing.", href: "https://github.com/MurtazaSiddiqui2003/size-chart-studio" },
@@ -40,7 +42,7 @@ export default function EcosystemPage() {
   return (
     <main className="ecosystem-page">
       <header className="ecosystem-nav">
-        <a className="wordmark" href="/"><span className="mark">E</span><span>EIZORA<span className="wordmark-light"> LABS</span></span></a>
+        <Link className="wordmark" href="/"><span className="mark">E</span><span>EIZORA<span className="wordmark-light"> LABS</span></span></Link>
         <nav aria-label="Ecosystem navigation"><a href="#products">Products</a><a href="#studios">Studios</a><a href="#shopify-assets">Shopify assets</a></nav>
         <a className="masthead-cta" href="/start-project">Work with us <Arrow /></a>
       </header>
@@ -73,9 +75,9 @@ export default function EcosystemPage() {
         <p className="ecosystem-disclaimer">The Shopify library is actively evolving. Individual assets and templates should be checked for theme compatibility and storefront QA before production use.</p>
       </section>
 
-      <section className="ecosystem-cta"><SectionLabel>04 / BUILT TO BE USEFUL</SectionLabel><h2>Have something<br />worth <em>building?</em></h2><p>From a focused tool to a complete digital experience, let's make the right thing with intent.</p><a href="/start-project">Start a conversation <Arrow /></a></section>
+      <section className="ecosystem-cta"><SectionLabel>04 / BUILT TO BE USEFUL</SectionLabel><h2>Have something<br />worth <em>building?</em></h2><p>From a focused tool to a complete digital experience, let&apos;s make the right thing with intent.</p><a href="/start-project">Start a conversation <Arrow /></a></section>
 
-      <footer className="footer ecosystem-footer"><a className="footer-brand" href="/">EIZORA LABS<span>®</span></a><span>DIGITAL PRODUCTS & TECHNOLOGY STUDIO</span><div><a href="/services">SERVICES ↗</a><a href="/portfolio">WORK ↗</a></div><small>© {new Date().getFullYear()} EIZORA LABS. MADE WITH INTENTION.</small></footer>
+      <footer className="footer ecosystem-footer"><Link className="footer-brand" href="/">EIZORA LABS<span>®</span></Link><span>DIGITAL PRODUCTS & TECHNOLOGY STUDIO</span><div><a href="/services">SERVICES ↗</a><a href="/portfolio">WORK ↗</a></div><small>© {new Date().getFullYear()} EIZORA LABS. MADE WITH INTENTION.</small></footer>
     </main>
   );
 }
