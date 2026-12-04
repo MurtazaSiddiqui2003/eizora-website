@@ -115,7 +115,7 @@ export default function Home() {
         <div className="home-studio-grid">{featuredStudios.map((item) => <article className="home-studio-card" key={item.name}>
           <div className="home-studio-card-top"><span>{item.number} / STUDIO</span><span>{item.status}</span></div>
           <div><span className="home-studio-type">{item.type}</span><h3>{item.name}</h3><p>{item.description}</p></div>
-          {item.href.startsWith("/") ? <a href={item.href}>EXPLORE STUDIO ↗</a> : <a href={item.href} target="_blank" rel="noreferrer">OPEN STUDIO ↗</a>}
+          {item.href ? (item.href.startsWith("/") ? <a href={item.href}>EXPLORE STUDIO ↗</a> : <a href={item.href} target="_blank" rel="noreferrer">OPEN STUDIO ↗</a>) : <span className="home-card-coming">OVERVIEW COMING SOON</span>}
         </article>)}</div>
       </section>
 
