@@ -12,7 +12,7 @@ const featuredStudios = [
   { name: "CRO Studio", type: "CONVERSION OPTIMIZATION", status: "DEPLOYED · EVOLVING", description: "Inspect storefront experiences and organize practical conversion improvements.", href: "https://eizora-cro-studio.vercel.app", number: "03" },
   { name: "Social Studio", type: "SOCIAL MEDIA WORKFLOW", status: "DEPLOYED · EVOLVING", description: "Plan, create, and organize social content across brand channels.", href: "https://eizora-social-studio.vercel.app", number: "04" },
   { name: "AI Studio", type: "AI RESEARCH & WORKFLOWS", status: "DEPLOYED · EVOLVING", description: "An evolving workspace for AI-powered research, model exploration, and useful workflows.", href: "https://github.com/MurtazaSiddiqui2003/eizora-ai-studio", number: "05" },
-  { name: "Shopify Studio", type: "STOREFRONT ASSETS", status: "ACTIVE BUILD", description: "A growing library of reusable Liquid sections, product experiences, and storefront templates.", href: "https://github.com/MurtazaSiddiqui2003/Shopify-Liquid", number: "06" },
+  { name: "Shopify Studio", type: "STOREFRONT ASSETS", status: "ACTIVE BUILD", description: "A growing library of reusable storefront sections, product experiences, and page templates.", href: "/shopify-studio", number: "06" },
 ];
 
 const services = [
@@ -49,11 +49,6 @@ export default function Home() {
           <span>SCROLL TO EXPLORE ↓</span>
         </div>
         <div className="hero-art" aria-hidden="true"><div className="art-ring ring-a" /><div className="art-ring ring-b" /><div className="art-cross">+</div><div className="art-caption">FORM FOLLOWS<br />FUNCTION.</div><div className="art-number">001—026</div></div>
-      </section>
-
-      <section className="intro-band">
-        <div className="section-index">01 / THE POINT OF VIEW</div>
-        <div className="intro-copy"><p>Good digital work is not decoration. It should make things <em>clearer, easier, faster</em> — for the people using it and the people running the business.</p><span>That’s the standard we work towards.</span></div>
       </section>
 
       <section className="section services-section" id="services">
@@ -100,28 +95,33 @@ export default function Home() {
         <div className="home-studio-grid">{featuredStudios.map((item) => <article className="home-studio-card" key={item.name}>
           <div className="home-studio-card-top"><span>{item.number} / STUDIO</span><span>{item.status}</span></div>
           <div><span className="home-studio-type">{item.type}</span><h3>{item.name}</h3><p>{item.description}</p></div>
-          <a href={item.href} target="_blank" rel="noreferrer">OPEN STUDIO ↗</a>
+          {item.href.startsWith("/") ? <a href={item.href}>EXPLORE STUDIO ↗</a> : <a href={item.href} target="_blank" rel="noreferrer">OPEN STUDIO ↗</a>}
         </article>)}</div>
       </section>
 
       <section className="home-shopify-section" id="shopify-assets">
         <div className="section-topline"><span>06 / SHOPIFY ASSETS</span><a href="/ecosystem#shopify-assets">EXPLORE THE CATALOGUE ↗</a></div>
-        <div className="home-shopify-inner"><div><span className="home-studio-type">EIZORA SHOPIFY STUDIO</span><h2>Better storefronts.<br /><em>One section at a time.</em></h2><p>Reusable Shopify Liquid sections, product-page experiences, cart components, and complete storefront templates—built as a growing asset library.</p><a href="https://github.com/MurtazaSiddiqui2003/Shopify-Liquid" target="_blank" rel="noreferrer">BROWSE SHOPIFY ASSETS ↗</a></div><div className="home-shopify-counts"><div><strong>05</strong><span>ASSET CATEGORIES</span></div><div><strong>04</strong><span>STARTER TEMPLATES</span></div><div><strong>01</strong><span>GROWING LIBRARY</span></div></div></div>
+        <div className="home-shopify-inner"><div><span className="home-studio-type">EIZORA SHOPIFY STUDIO</span><h2>Better storefronts.<br /><em>One section at a time.</em></h2><p>Reusable Shopify Liquid sections, product-page experiences, cart components, and complete storefront templates—built as a growing asset library.</p><a href="/shopify-studio">EXPLORE THE COMPONENT LIBRARY ↗</a></div><div className="home-shopify-counts"><div><strong>05</strong><span>ASSET CATEGORIES</span></div><div><strong>25</strong><span>LIQUID SECTIONS</span></div><div><strong>04</strong><span>PAGE TEMPLATES</span></div></div></div>
+      </section>
+
+      <section className="intro-band">
+        <div className="section-index">07 / THE POINT OF VIEW</div>
+        <div className="intro-copy"><p>Good digital work is not decoration. It should make things <em>clearer, easier, faster</em> — for the people using it and the people running the business.</p><span>That’s the standard we work towards.</span></div>
       </section>
 
       <section className="approach-section">
-        <div className="section-topline"><span>07 / THE METHOD</span><span>NO SMOKE. NO MIRRORS.</span></div>
+        <div className="section-topline"><span>08 / THE METHOD</span><span>NO SMOKE. NO MIRRORS.</span></div>
         <div className="approach-layout"><h2>Clear heads.<br /><em>Good work.</em></h2><div className="steps">{steps.map(([n, title, desc]) => <article className="step" key={n}><span>{n} /</span><div><h3>{title}</h3><p>{desc}</p></div></article>)}</div></div>
       </section>
 
       <section className="studio-section" id="studio">
         <div className="studio-graphic"><span className="studio-e">E</span><span className="studio-graphic-note">INDEPENDENT BY NATURE<br />INTENTIONAL BY DESIGN</span></div>
-        <div className="studio-copy"><div className="section-index">08 / THE STUDIO</div><h2>Small studio.<br /><em>Wide lens.</em></h2><p>Eizora Labs is an independent digital studio founded by Murtaza Siddiqui. We bring design thinking and hands-on development together to help growing businesses build a stronger presence online.</p><p>We believe in useful ideas, honest collaboration, and making every detail earn its place.</p><div className="founder-line"><span>MURTAZA SIDDIQUI</span><span>FOUNDER / BUILDER</span></div></div>
+        <div className="studio-copy"><div className="section-index">09 / THE STUDIO</div><h2>Small studio.<br /><em>Wide lens.</em></h2><p>Eizora Labs is an independent digital studio founded by Murtaza Siddiqui. We bring design thinking and hands-on development together to help growing businesses build a stronger presence online.</p><p>We believe in useful ideas, honest collaboration, and making every detail earn its place.</p><div className="founder-line"><span>MURTAZA SIDDIQUI</span><span>FOUNDER / BUILDER</span></div></div>
       </section>
 
-      <section className="ecosystem-home-promo"><div className="section-topline"><span>09 / THE EIZORA ECOSYSTEM</span><a href="/ecosystem">EXPLORE PRODUCTS & STUDIOS ↗</a></div><div className="ecosystem-home-promo-inner"><h2>Built to be<br /><em>useful.</em></h2><p>Explore our digital products, specialized studios, and growing library of Shopify storefront assets — all under one roof.</p><a href="/ecosystem">Explore the ecosystem <span>↗</span></a></div></section>
+      <section className="ecosystem-home-promo"><div className="section-topline"><span>10 / THE EIZORA ECOSYSTEM</span><a href="/ecosystem">EXPLORE PRODUCTS & STUDIOS ↗</a></div><div className="ecosystem-home-promo-inner"><h2>Built to be<br /><em>useful.</em></h2><p>Explore our digital products, specialized studios, and growing library of Shopify storefront assets — all under one roof.</p><a href="/ecosystem">Explore the ecosystem <span>↗</span></a></div></section>
 
-      <section className="contact-section" id="contact"><div className="section-topline"><span>10 / YOUR NEXT MOVE</span><span>GOOD THINGS START WITH A CONVERSATION</span></div><div className="contact-main"><h2>Have a good<br />one in <em>mind?</em></h2><div className="contact-right"><p>Tell us what you’re building, fixing, or figuring out. We’ll bring curiosity and a practical point of view.</p><a className="contact-link" href="/start-project">Tell us about your project <span>↗</span></a><a className="contact-whatsapp" href="https://wa.me/923099864045" target="_blank" rel="noreferrer">Or message us on WhatsApp ↗</a></div></div></section>
+      <section className="contact-section" id="contact"><div className="section-topline"><span>11 / YOUR NEXT MOVE</span><span>GOOD THINGS START WITH A CONVERSATION</span></div><div className="contact-main"><h2>Have a good<br />one in <em>mind?</em></h2><div className="contact-right"><p>Tell us what you’re building, fixing, or figuring out. We’ll bring curiosity and a practical point of view.</p><a className="contact-link" href="/start-project">Tell us about your project <span>↗</span></a><a className="contact-whatsapp" href="https://wa.me/923099864045" target="_blank" rel="noreferrer">Or message us on WhatsApp ↗</a></div></div></section>
 
       <footer className="footer"><a className="footer-brand" href="#top">EIZORA LABS<span>®</span></a><span>INDEPENDENT DIGITAL COMMERCE STUDIO</span><div><a href="/services">SERVICES ↗</a><a href="/start-project">START A PROJECT ↗</a></div><small>© {new Date().getFullYear()} EIZORA LABS. MADE WITH INTENTION.</small></footer>
     </main>
