@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 
 export default function AdminLoginPage() {
   const router = useRouter();
@@ -29,7 +30,7 @@ export default function AdminLoginPage() {
   }
 
   return <main className="admin-shell">
-    <div className="admin-top"><a href="/" className="admin-brand"><span>E</span> EIZORA LABS</a><a href="/">BACK TO WEBSITE ↗</a></div>
+    <div className="admin-top"><Link href="/" className="admin-brand"><span>E</span> EIZORA LABS</Link><Link href="/">BACK TO WEBSITE ↗</Link></div>
     <section className="admin-login">
       <span className="admin-kicker">EIZORA LABS / PRIVATE AREA</span>
       <h1>{mode === "login" ? <>Welcome<br/><em>back.</em></> : <>Create your<br/><em>admin account.</em></>}</h1>
