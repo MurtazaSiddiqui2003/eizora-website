@@ -6,11 +6,11 @@ const products = [
 ];
 
 const studios = [
-  { name: "Product Studio", tag: "AI product imagery", status: "In development", description: "Create product photography concepts and visual variations from ordinary product images.", href: "https://eizora-product-studio.vercel.app" },
+  { name: "Product Studio", tag: "AI product imagery", status: "Deployed · evolving", description: "Create product photography concepts and visual variations from ordinary product images.", href: "https://eizora-product-studio.vercel.app" },
   { name: "Content Studio", tag: "Content & SEO", status: "Deployed · evolving", description: "Plan and create structured content for brands, websites, and search discovery.", href: "https://eizora-content-studio.vercel.app" },
   { name: "CRO Studio", tag: "Conversion optimization", status: "Deployed · evolving", description: "Inspect storefront experiences, surface usability opportunities, and organize practical improvements.", href: "https://eizora-cro-studio.vercel.app" },
   { name: "Social Studio", tag: "Social media workflow", status: "Deployed · evolving", description: "A workspace for planning, creating, and organizing social content across brand channels.", href: "https://eizora-social-studio.vercel.app" },
-  { name: "AI Studio", tag: "AI research & workflows", status: "In development", description: "An evolving home for AI-powered research, model exploration, and useful workflows.", href: "https://github.com/MurtazaSiddiqui2003/eizora-ai-studio" },
+  { name: "AI Studio", tag: "AI research & workflows", status: "Deployed · evolving", description: "An evolving home for AI-powered research, model exploration, and useful workflows.", href: "https://github.com/MurtazaSiddiqui2003/eizora-ai-studio" },
   { name: "Shopify Studio", tag: "Storefront assets", status: "Active build", description: "A growing library of reusable Shopify Liquid sections, product experiences, and storefront templates.", href: "https://github.com/MurtazaSiddiqui2003/Shopify-Liquid" },
 ];
 
