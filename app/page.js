@@ -48,10 +48,10 @@ export default function Home() {
           <span className="hero-stamp">BUILT TO BE USEFUL<span>®</span></span>
           <span>SCROLL TO EXPLORE ↓</span>
         </div>
-        <div className="hero-art" aria-hidden="true"><div className="art-ring ring-a" /><div className="art-ring ring-b" /><div className="art-cross">E</div><div className="art-caption">FORM FOLLOWS<br />FUNCTION.</div><div className="art-number">001—026</div></div>
+        <div className="hero-art" aria-hidden="true"><div className="art-core" /><div className="art-ring ring-a" /><div className="art-ring ring-b" /><div className="art-cross">E</div><div className="art-caption">FORM FOLLOWS<br />FUNCTION.</div><div className="art-number">001—026</div></div>
       </section>
 
-      <section className="home-spotlight-section" id="built-here">
+      <div className="signal-marquee" aria-label="Eizora builds digital products, studios, and storefront systems"><div className="signal-marquee-track"><span>PRODUCTS</span><b>✳</b><span>PLATFORMS</span><b>✳</b><span>STOREFRONTS</span><b>✳</b><span>EXPERIENCES</span><b>✳</b><span>PRODUCTS</span><b>✳</b><span>PLATFORMS</span><b>✳</b><span>STOREFRONTS</span><b>✳</b><span>EXPERIENCES</span><b>✳</b></div></div>\n\n      <section className="home-spotlight-section" id="built-here">
         <div className="section-topline"><span>01 / BUILT INSIDE EIZORA</span><span>PRODUCTS · STUDIOS · STOREFRONT SYSTEMS</span></div>
         <div className="spotlight-heading"><h2>Ideas are easy.<br /><em>We build the useful part.</em></h2><p>Our own products and focused studios turn real workflows into tools people can put to work.</p></div>
         <div className="spotlight-grid">
