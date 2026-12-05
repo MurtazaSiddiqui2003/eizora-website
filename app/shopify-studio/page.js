@@ -1,3 +1,6 @@
+"use client";
+
+import { useMemo, useState } from "react";
 import Link from "next/link";
 
 export const metadata = {
@@ -51,6 +54,13 @@ const templates = [
 function Arrow() { return <span aria-hidden="true">↗</span>; }
 
 export default function ShopifyStudioPage() {
+  const [activeCategory, setActiveCategory] = useState("all");
+  const [searchTerm, setSearchTerm] = useState("");
+  const visibleGroups = useMemo(() => assetGroups
+    .filter((group) => activeCategory === "all" || group.id === activeCategory)
+    .map((group) => ({ ...group, items: group.items.filter(([name, id, description]) => `${name} ${id} ${description} ${group.title}`.toLowerCase().includes(searchTerm.toLowerCase().trim())) }))
+    .filter((group) => group.items.length > 0), [activeCategory, searchTerm]);
+  const totalVisible = visibleGroups.reduce((count, group) => count + group.items.length, 0);
   return (
     <main className="shopify-studio-page">
       <header className="shopify-studio-nav">
@@ -84,8 +94,15 @@ export default function ShopifyStudioPage() {
       <section className="shopify-library-section" id="library">
         <div className="shopify-section-head"><span>01 / THE COMPONENT LIBRARY</span><p>Explore the growing collection by the job each component does. Each entry includes a concise description and a direct way to discuss implementation or customization.</p></div>
         <div className="shopify-library-heading"><h2>Small pieces.<br /><em>Better journeys.</em></h2><p>Start with one useful improvement, or bring the pieces together into a more considered storefront.</p></div>
-        <nav className="shopify-category-nav" aria-label="Component categories">{assetGroups.map(group => <a key={group.id} href={`#category-${group.id}`}>{group.number} / {group.title}</a>)}</nav>
-        {assetGroups.map(group => (
+        <div className="shopify-library-controls">
+          <label className="shopify-search"><span>FIND A COMPONENT</span><input type="search" value={searchTerm} onChange={(event) => setSearchTerm(event.target.value)} placeholder="Search sections, features, or use cases…" /></label>
+          <div className="shopify-filter-row" aria-label="Filter component categories">
+            <button type="button" className={activeCategory === "all" ? "is-active" : ""} onClick={() => setActiveCategory("all")}>All components <span>23</span></button>
+            {assetGroups.map((group) => <button type="button" key={group.id} className={activeCategory === group.id ? "is-active" : ""} onClick={() => setActiveCategory(group.id)}>{group.title}</button>)}
+          </div>
+          <p className="shopify-results-count">{String(totalVisible).padStart(2, "0")} COMPONENTS SHOWN <span>·</span> {visibleGroups.length} CATEGORIES</p>
+        </div>
+        {visibleGroups.length ? visibleGroups.map(group => (
           <section className="shopify-asset-group" id={`category-${group.id}`} key={group.id}>
             <div className="shopify-asset-group-title"><span>{group.number} / CATEGORY</span><div><h3>{group.title}</h3><p>{group.intro}</p></div></div>
             <div className="shopify-component-grid">
@@ -99,7 +116,7 @@ export default function ShopifyStudioPage() {
               ))}
             </div>
           </section>
-        ))}
+        )) : <div className="shopify-empty-state"><span>NO MATCHES / 00</span><h3>No component found.</h3><p>Try another search term or clear the active category filter.</p><button type="button" onClick={() => { setSearchTerm(""); setActiveCategory("all"); }}>Clear filters ↗</button></div>}
       </section>
 
       <section className="shopify-template-section" id="templates">
