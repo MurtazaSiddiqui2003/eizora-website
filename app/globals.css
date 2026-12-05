@@ -918,3 +918,24 @@ body{background:#0b0e13;color:#f1f3f7}
 .home-studio-card>a{color:#dce5ff;border-color:#7896ff}
 .home-studio-card .home-card-coming{font:8px var(--mono);letter-spacing:.08em;color:#8494b1}
 @media(prefers-reduced-motion:reduce){.home-product-card,.home-studio-card{transition:none}}
+
+
+/* Shopify Studio library controls */
+.shopify-library-controls{padding:20px 0 10px;border-top:1px solid #303949}
+.shopify-search{display:flex;align-items:center;gap:22px;max-width:680px;padding:0 0 14px;border-bottom:1px solid #35445d}
+.shopify-search>span{flex:0 0 auto;font:8px var(--mono);letter-spacing:.12em;color:#91a8ff}
+.shopify-search input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:#f1f3f7;font:12px var(--sans)}
+.shopify-search input::placeholder{color:#75839a}
+.shopify-search:focus-within{border-color:#91a8ff}
+.shopify-filter-row{display:flex;flex-wrap:wrap;gap:8px;padding:18px 0 10px}
+.shopify-filter-row button{appearance:none;border:1px solid #303949;background:#101722;color:#aebbd1;padding:10px 12px;font:8px var(--mono);letter-spacing:.04em;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.shopify-filter-row button:hover,.shopify-filter-row button.is-active{background:#91a8ff;border-color:#91a8ff;color:#090c12}
+.shopify-filter-row button span{margin-left:8px;opacity:.7}
+.shopify-results-count{font:7px var(--mono);letter-spacing:.12em;color:#7f8da5;margin:12px 0 0}
+.shopify-results-count span{padding:0 7px;color:#91a8ff}
+.shopify-empty-state{margin:30px 0 10px;padding:45px;border:1px dashed #35445d;background:radial-gradient(ellipse at 80% 20%,rgba(77,106,179,.12),transparent 55%),#101722}
+.shopify-empty-state>span{font:8px var(--mono);letter-spacing:.12em;color:#91a8ff}
+.shopify-empty-state h3{font-size:28px;font-weight:500;letter-spacing:-.05em;margin:18px 0 8px}
+.shopify-empty-state p{font-size:11px;color:#a4adbc}
+.shopify-empty-state button{margin-top:12px;border:0;border-bottom:1px solid #7896ff;padding:0 0 8px;background:transparent;color:#dce5ff;font:8px var(--mono);text-transform:uppercase;cursor:pointer}
+@media(max-width:620px){.shopify-search{display:block}.shopify-search>span{display:block;margin-bottom:12px}.shopify-search input{font-size:11px}.shopify-filter-row{gap:6px}.shopify-filter-row button{padding:9px;font-size:7px}.shopify-empty-state{padding:28px 20px}}
